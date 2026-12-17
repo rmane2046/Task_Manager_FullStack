@@ -124,19 +124,19 @@ mvn test
 
 **Empty state**
 
-![Empty state](screenshots/empty.png)
+![Empty state](screenshot/empty.png)
 
 **Task list**
 
-![Task list](screenshots/list.png)
+![Task list](screenshot/list.png)
 
 **Editing a task**
 
-![Editing a task](screenshots/edit.png)
+![Editing a task](screenshot/edit.png)
 
 **Validation error**
 
-![Validation error](screenshots/error.png)
+![Validation error](screenshot/error.png)
 
 ## How I used Code0
 
