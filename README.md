@@ -124,15 +124,15 @@ mvn test
 
 **Empty state**
 
-![Empty state](screenshot/empty.png)
+![Empty state](screenshot/Test-1.png)
 
 **Task list**
 
-![Task list](screenshot/list.png)
+![Task list](screenshot/Test-2.png)
 
 **Editing a task**
 
-![Editing a task](screenshot/edit.png)
+![Editing a task](screenshot/Test-4.png)
 
 **Validation error**
 
